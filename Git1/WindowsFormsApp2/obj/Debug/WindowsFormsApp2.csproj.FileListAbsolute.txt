@@ -1,0 +1,16 @@
+Z:\Git1\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe.config
+Z:\Git1\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.exe
+Z:\Git1\WindowsFormsApp2\bin\Debug\WindowsFormsApp2.pdb
+Z:\Git1\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.AssemblyReference.cache
+Z:\Git1\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form1.resources
+Z:\Git1\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form2.resources
+Z:\Git1\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form3.resources
+Z:\Git1\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form4.resources
+Z:\Git1\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form5.resources
+Z:\Git1\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Form6.resources
+Z:\Git1\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.Properties.Resources.resources
+Z:\Git1\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.GenerateResource.cache
+Z:\Git1\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.csproj.CoreCompileInputs.cache
+Z:\Git1\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.exe
+Z:\Git1\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.pdb
+Z:\Git1\WindowsFormsApp2\obj\Debug\WindowsFormsApp2.exe.config
